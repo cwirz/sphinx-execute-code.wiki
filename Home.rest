@@ -9,9 +9,7 @@ Go to the Code tab, click on the code dropdown, and click download zip. Extract 
 
 2. **Install it**
 
-Open the terminal (cmd) and use :code:`cd` to access the extracted files. Then run:
-
-.. codeblock:: bash
+Open the terminal (cmd) and use :code:`cd` to access the extracted files. Then run::
 
     pip install .
 
