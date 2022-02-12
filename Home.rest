@@ -1,7 +1,7 @@
 How to install
 ----------------
 
-It might not be clear how to install this. If you follow what it says in the read me, then you install the wrong thing. However, you can take these steps, install to install the right package.
+If you follow the readme, you will install the wrong package. However, if you follow these directions, then you can install the right package. 
 
 1. **Download the source code**
 
@@ -15,6 +15,6 @@ Open the terminal (cmd) and use :code:`cd` to access the extracted files. Then r
 
 3. **Apply it**
 
-The Read Me should guide you for the rest of the way from now on.
+The readme should guide you for the rest of the way from now on.
 
 
